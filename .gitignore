@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.trl-*
+.vercel/
+*.log
+coverage/
+exports/
+*.zip
+
+# Hasil dan catatan penelitian yang mungkin diunduh ke root proyek
+*.csv
+*.ndjson
+*-private.json
+audit*.json
+analisis*.json
+config*.json
+bot-*.json
+seeds-*.json
+peserta-*.json
+pso-*.json
+weights-*.json
